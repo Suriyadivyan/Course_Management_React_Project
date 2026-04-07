@@ -1,0 +1,74 @@
+{
+  "users": [
+    {
+      "username": "admin",
+      "email": "admin@gmail.com",
+      "password": "admin@123",
+      "role": "admin",
+      "id": "85b5"
+    },
+    {
+      "id": "7d6e8a35-03a3-48b4-a08a-68eecc87e380",
+      "username": "Akshay",
+      "email": "a@gmail.com",
+      "password": "a@123",
+      "confirmPassword": "a@123",
+      "role": "user"
+    },
+    {
+      "id": "0fbf9f57-8d29-421e-b7db-bd1f5bbb614d",
+      "username": "siva",
+      "email": "siva@gmail.com",
+      "password": "siva1234",
+      "confirmPassword": "siva1234",
+      "role": "user"
+    }
+  ],
+  "courses": [
+    {
+      "cid": 101,
+      "cname": "python full stack",
+      "course_image": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20210215160315/FREE-Python-Course-For-Beginners.png",
+      "course_fee": 30000,
+      "course_duration": "6 months",
+      "course_author": "Rajesh Sir",
+      "id": "ddcc"
+    },
+    {
+      "cid": 102,
+      "cname": "Java full stack",
+      "course_image": "https://www.coursesxpert.com/wp-content/uploads/2021/01/Java-Course.jpg",
+      "course_fee": 30000,
+      "course_duration": "6 months",
+      "course_author": "Keshav Sir",
+      "id": "24ce"
+    },
+    {
+      "cid": 103,
+      "cname": "Mern full stack",
+      "course_image": "https://tse1.mm.bing.net/th/id/OIP.kUcrjifpGcJVPD01rZFzTwHaEP?cb=ucfimg2&ucfimg=1&w=1300&h=744&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "course_fee": 35000,
+      "course_duration": "4 months",
+      "course_author": "Srinivasa Sir",
+      "id": "bcde"
+    },
+    {
+      "id": "4bc394c4-3096-4d81-bb3b-9987d27e4a8c",
+      "cname": "devops",
+      "course_image": "https://media.geeksforgeeks.org/wp-content/uploads/20230410112114/DevOps.png",
+      "course_fee": "30000",
+      "course_duration": "4 months",
+      "course_author": "siva"
+    },
+    {
+      "id": "884d",
+      "cid": "21559dc5-086f-44fb-b7e9-dce3de3c136b",
+      "cname": "Reactjs",
+      "course_image": "https://www.traininginbangalore.com/images/infographics/react-js-training-in-bangalore-tib.jpg",
+      "course_fee": "15000",
+      "course_duration": "1 month",
+      "course_author": "karthik"
+    }
+  ],
+  "cart": []
+}
